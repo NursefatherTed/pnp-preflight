@@ -1,0 +1,19 @@
+# Example configuration for pnp-preflight (e.g. Shattered Straits: Lite v2.5)
+
+[general]
+tolerance_mm = 1.5
+check_duplicates = true
+
+# Files matching these glob patterns must contain a /Separation /CutContour spot color
+cutcontour_globs = [
+    "*Token*.pdf",
+    "*CUT*.pdf",
+    "*Stiker*.pdf",
+]
+
+# Files matching these glob patterns are expected to have uniform A4 or A2 dimensions
+[expected_sizes]
+"*Peta*A2*.pdf" = "A2"
+"*Kartu*.pdf" = "A4"
+"*Player*Mat*.pdf" = "A4"
+"*Lembar*.pdf" = "A4"
